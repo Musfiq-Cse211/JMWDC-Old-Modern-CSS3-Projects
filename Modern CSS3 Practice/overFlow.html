@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overflow</title>
+    <style>
+        .main-box-1 {
+            width: 250px;
+            height: 150px;
+            border: 5px solid red;
+            /* overflow: hidden */
+            overflow: scroll;
+            overflow-x: hidden;
+
+        }
+        .main-box-2 {
+            width: 250px;
+            height: 150px;
+            border: 5px solid blue;
+            overflow: auto;
+        }
+        .small {
+            width: 100px;
+            border: 2px solid rgb(140, 0, 255);
+            overflow: hidden;
+        }
+        .short-text {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+    </style>
+</head>
+<body>
+    <h1>This is Overflow Topics</h1>
+    <div class="small">
+        <p class="short-text" title="This is a technique of overflow topics. So we using tooltip!">This is a technique of overflow topics. So we using tooltip!</p>
+    </div>
+    <div class="main-box-1">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa dolorem soluta similique dicta assumenda unde accusamus eaque harum obcaecati! Optio esse laborum labore possimus quas quis nobis iure fugiat facere quos deserunt, deleniti consectetur totam necessitatibus iste vero ab quaerat suscipit. Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, dicta? Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit nisi nesciunt molestiae inventore eligendi magni laboriosam, at consequatur totam sapiente?</p>
+    </div>
+    <div class="main-box-2">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa dolorem soluta similique dicta assumenda unde accusamus eaque harum obcaecati! Optio esse laborum labore possimus quas quis nobis iure fugiat facere quos deserunt, deleniti consectetur totam necessitatibus iste vero ab quaerat suscipit. Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, dicta? Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit nisi nesciunt molestiae inventore eligendi magni laboriosam, at consequatur totam sapiente?</p>
+    </div>
+    <div class="container">
+        <div class="box">Box-1</div>
+        <div class="box">Box-2</div>
+        <div class="box">Box-3</div>
+        <div class="box">Box-3</div>
+    </div>
+</body>
+</html>

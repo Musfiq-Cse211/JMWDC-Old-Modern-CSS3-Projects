@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    @import "https://fonts.googleapis.com/css?family=Montserrat";
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background:  #bcafe0;
+    }
+
+    .wrap {
+      max-width: 1110px;
+      margin: 0 auto;
+      padding: 10px;
+      height: calc(100vh - 20px);
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+
+      margin: 10px 0;
+      padding: 10px;
+      box-shadow: 10px 5px 10px 0px rgba(0, 0, 0, 0.2);
+      background-color: #fff;
+      height: 100%;
+    }
+
+    .container-1-1 {
+      display: flex;
+      flex-direction: column;
+      flex-basis: 100%;
+    }
+
+    .container-1-2 {
+      display: flex;
+      flex-basis: 100%;
+    }
+
+    .item {
+      flex-grow: 1;
+
+
+      color: #fff;
+      background-color: #00407c;
+      padding: 20px;
+      font-family: "Montserrat";
+      font-weight: bold;
+      font-size: calc(1vw + 1em);
+    }
+
+    .a {
+      background-color: rgb(221, 46, 221);
+    }
+
+    .b {
+      background-color: rgb(123, 167, 37);
+    }
+
+    .c {
+      background-color: royalblue;
+    }
+
+    .d {
+      background-color: rebeccapurple;
+    }
+
+    @media (min-width: 768px) {
+      .container-1-1 {
+        flex-direction: row;
+        flex-wrap: wrap;
+        flex-basis: 60%
+      }
+      .container-1-2 {
+        flex-basis: 40%;
+      }
+      .a {
+        flex-basis: 50%;
+      }
+      .b {
+        flex-basis: 50%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="container">
+      <div class="container-1-1">
+        <div class="item a">A</div>
+        <div class="item b">B</div>
+        <div class="item d">D</div>
+      </div>
+      <div class="container-1-2">
+        <div class="item c">C</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
